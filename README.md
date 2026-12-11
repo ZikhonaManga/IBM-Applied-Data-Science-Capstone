@@ -34,12 +34,3 @@ The repository is organized into a step-by-step data science pipeline:
 4. **Predictive Modeling**: Split data into training and test sets, applied feature scaling, tuned hyperparameters via GridSearchCV, and evaluated model performance.
 
 ---
-
-## Getting Started
-
-To run the code locally, clone the repository and install the required dependencies:
-
-```bash
-git clone [https://github.com/ZikhonaManga/IBM-Applied-Data-Science-Capstone.git](https://github.com/ZikhonaManga/IBM-Applied-Data-Science-Capstone.git)
-cd IBM-Applied-Data-Science-Capstone
-pip install -r requirements.txt
