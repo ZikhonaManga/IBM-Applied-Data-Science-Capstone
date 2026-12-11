@@ -28,10 +28,10 @@ The repository is organized into a step-by-step data science pipeline:
 
 ## Methodology & Pipeline
 
-1. **Data Collection**: Sourced raw data via the SpaceX API and web scraping[cite: 1].
-2. **Data Wrangling & EDA**: Standardized variables, handled missing values, engineered features (like creating landing outcome binary labels), and ran SQL queries[cite: 1].
-3. **Visualization & Dashboards**: Built geographic maps with Folium and an interactive dashboard using Plotly Dash to present key performance indicators[cite: 1].
-4. **Predictive Modeling**: Split data into training and test sets, applied feature scaling, tuned hyperparameters via GridSearchCV, and evaluated model performance[cite: 1].
+1. **Data Collection**: Sourced raw data via the SpaceX API and web scraping.
+2. **Data Wrangling & EDA**: Standardized variables, handled missing values, engineered features (like creating landing outcome binary labels), and ran SQL queries.
+3. **Visualization & Dashboards**: Built geographic maps with Folium and an interactive dashboard using Plotly Dash to present key performance indicators.
+4. **Predictive Modeling**: Split data into training and test sets, applied feature scaling, tuned hyperparameters via GridSearchCV, and evaluated model performance.
 
 ---
 
